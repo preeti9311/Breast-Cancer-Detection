@@ -1,0 +1,41 @@
+{
+  "best_model": "Logistic Regression",
+  "best_accuracy": 98.25,
+  "all_results": {
+    "Random Forest": {
+      "accuracy": 94.74,
+      "auc": 0.9931,
+      "cv_score": 95.82,
+      "precision": 94.74,
+      "recall": 94.74
+    },
+    "XGBoost": {
+      "accuracy": 94.74,
+      "auc": 0.9917,
+      "cv_score": 96.48,
+      "precision": 94.74,
+      "recall": 94.74
+    },
+    "Logistic Regression": {
+      "accuracy": 98.25,
+      "auc": 0.9954,
+      "cv_score": 97.8,
+      "precision": 98.25,
+      "recall": 98.25
+    },
+    "SVM": {
+      "accuracy": 97.37,
+      "auc": 0.9957,
+      "cv_score": 96.92,
+      "precision": 97.4,
+      "recall": 97.37
+    },
+    "Gradient Boosting": {
+      "accuracy": 94.74,
+      "auc": 0.9878,
+      "cv_score": 95.6,
+      "precision": 94.74,
+      "recall": 94.74
+    }
+  }
+}
