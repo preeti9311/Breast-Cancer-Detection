@@ -1,0 +1,57 @@
+EDA SUMMARY — Breast Cancer Wisconsin Dataset
+=============================================
+Total Samples  : 569
+Total Features : 30
+Missing Values : 0
+CLASS DISTRIBUTION:
+--------------------------------------------
+Malignant Cases      : 357 (62.7%)
+Benign Cases         : 212 (37.3%)
+
+KEY FINDINGS
+------------
+1. Dataset is clean with no missing values.
+2. Slight class imbalance exists, but it is not severe enough to require immediate resampling.
+3. Strong predictors of diagnosis include:
+   - worst concave points   (-0.7936)
+   - worst perimeter        (-0.7829)
+   - mean concave points    (-0.7766)
+   - worst radius           (-0.7765)
+   - mean perimeter         (-0.7426)
+4. Features related to tumor size, perimeter, area, and concavity show the strongest relationship with diagnosis.
+5. Malignant tumors generally exhibit:
+   - Higher concavity
+   - More concave points
+   - Larger radius
+   - Larger perimeter
+   - Larger area
+6. Significant multicollinearity observed among:
+   - mean radius ↔ mean perimeter ↔ mean area
+   - worst radius ↔ worst perimeter ↔ worst area
+7. Correlation heatmap confirms that several geometric measurements are highly related and may be redundant for some models.
+
+TOP FEATURES BY CORRELATION WITH TARGET
+---------------------------------------
+1. worst concave points   : -0.7936
+2. worst perimeter        : -0.7829
+3. mean concave points    : -0.7766
+4. worst radius           : -0.7765
+5. mean perimeter         : -0.7426
+6. worst area             : -0.7338
+7. mean radius            : -0.7300
+8. mean area              : -0.7090
+9. mean concavity         : -0.6964
+10. worst concavity       : -0.6596
+
+CONCLUSION
+----------
+The dataset is well-structured, clean, and highly suitable for supervised machine learning. Tumor shape and size-related features are the most influential indicators for distinguishing malignant and benign tumors.
+
+NEXT STEP
+---------
+Day 3: Data Preprocessing & Model Training
+- Train Logistic Regression
+- Random Forest
+- XGBoost
+- LightGBM
+- Evaluate using Accuracy, Precision, Recall, F1-Score, and ROC-AUC
